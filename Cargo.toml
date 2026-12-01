@@ -1,0 +1,9 @@
+# Fonts: Roy/SAC TheDraw TDF collection (roysac.com), all free
+[package]
+name = "tdf"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "tdf"
+path = "src/main.rs"
